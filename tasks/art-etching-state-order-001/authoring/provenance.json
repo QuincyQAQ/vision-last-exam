@@ -1,0 +1,582 @@
+{
+  "source": "National Gallery of Art Open Data (CC0-1.0)",
+  "shuffle_seed": 2026122908,
+  "series": [
+    {
+      "plate": "plate_A",
+      "artist": "Mary Cassatt",
+      "title": "In the Omnibus",
+      "true_order": [
+        "A_01",
+        "A_05",
+        "A_04",
+        "A_03",
+        "A_02"
+      ],
+      "impressions": [
+        {
+          "impression_id": "A_01",
+          "chronological_rank": 1,
+          "catalogue_state": "2/7",
+          "nga_objectid": "33351",
+          "nga_accession": "1946.21.93",
+          "medium": "drypoint with graphite on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 7, ii/vii.",
+          "saved_size": [
+            790,
+            1024
+          ]
+        },
+        {
+          "impression_id": "A_05",
+          "chronological_rank": 2,
+          "catalogue_state": "3/7",
+          "nga_objectid": "5928",
+          "nga_accession": "1943.3.2753",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 7, iii/vii.",
+          "saved_size": [
+            743,
+            1024
+          ]
+        },
+        {
+          "impression_id": "A_04",
+          "chronological_rank": 3,
+          "catalogue_state": "4/7",
+          "nga_objectid": "5927",
+          "nga_accession": "1943.3.2752",
+          "medium": "drypoint and aquatint on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 7, iv/vii.",
+          "saved_size": [
+            745,
+            1024
+          ]
+        },
+        {
+          "impression_id": "A_03",
+          "chronological_rank": 4,
+          "catalogue_state": "6/7",
+          "nga_objectid": "5939",
+          "nga_accession": "1943.3.2764",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 7, vi/vii.",
+          "saved_size": [
+            727,
+            1024
+          ]
+        },
+        {
+          "impression_id": "A_02",
+          "chronological_rank": 5,
+          "catalogue_state": "7/7",
+          "nga_objectid": "46725",
+          "nga_accession": "1963.10.250",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 7, vii/vii.",
+          "saved_size": [
+            739,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_B",
+      "artist": "Thomas Butts, Jr. after William Blake",
+      "title": "Lear and Cordelia",
+      "true_order": [
+        "B_05",
+        "B_02",
+        "B_01",
+        "B_03",
+        "B_04"
+      ],
+      "impressions": [
+        {
+          "impression_id": "B_05",
+          "chronological_rank": 1,
+          "catalogue_state": "1/5",
+          "nga_objectid": "11478",
+          "nga_accession": "1943.3.8976",
+          "medium": "engraving",
+          "reference": "Bindman, David. _The Complete Graphic Works of William Blake_. London, 1978: 412 [i/v].",
+          "saved_size": [
+            1024,
+            750
+          ]
+        },
+        {
+          "impression_id": "B_02",
+          "chronological_rank": 2,
+          "catalogue_state": "2/5",
+          "nga_objectid": "11479",
+          "nga_accession": "1943.3.8977",
+          "medium": "engraving",
+          "reference": "Bindman, David. _The Complete Graphic Works of William Blake_. London, 1978: 412 [ii/v].",
+          "saved_size": [
+            1024,
+            737
+          ]
+        },
+        {
+          "impression_id": "B_01",
+          "chronological_rank": 3,
+          "catalogue_state": "3/5",
+          "nga_objectid": "11480",
+          "nga_accession": "1943.3.8978",
+          "medium": "engraving",
+          "reference": "Bindman, David. _The Complete Graphic Works of William Blake_. London, 1978: 412 [iii/v].",
+          "saved_size": [
+            1024,
+            755
+          ]
+        },
+        {
+          "impression_id": "B_03",
+          "chronological_rank": 4,
+          "catalogue_state": "4/5",
+          "nga_objectid": "11481",
+          "nga_accession": "1943.3.8979",
+          "medium": "engraving",
+          "reference": "Bindman, David. _The Complete Graphic Works of William Blake_. London, 1978: 412 [iv/v].",
+          "saved_size": [
+            1024,
+            731
+          ]
+        },
+        {
+          "impression_id": "B_04",
+          "chronological_rank": 5,
+          "catalogue_state": "5/5",
+          "nga_objectid": "11482",
+          "nga_accession": "1943.3.8980",
+          "medium": "engraving",
+          "reference": "Bindman, David. _The Complete Graphic Works of William Blake_. London, 1978: 412 [v/v].",
+          "saved_size": [
+            1024,
+            731
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_C",
+      "artist": "James McNeill Whistler",
+      "title": "La Marchande de Moutarde",
+      "true_order": [
+        "C_01",
+        "C_03",
+        "C_02",
+        "C_04"
+      ],
+      "impressions": [
+        {
+          "impression_id": "C_01",
+          "chronological_rank": 1,
+          "catalogue_state": "1/5",
+          "nga_objectid": "10906",
+          "nga_accession": "1943.3.8409",
+          "medium": "etching in dark brown on laid paper",
+          "reference": "MacDonald, Margaret, Grischka Petri, Meg Hausberg, and Joanna Meacock. _James McNeill Whistler: The Etchings, A Catalogue Raisonn\u00e9._ Scotland: University of Glasgow, 2012, no. 20, i/v.  http://etchings.arts.gla.ac.uk",
+          "saved_size": [
+            597,
+            1024
+          ]
+        },
+        {
+          "impression_id": "C_03",
+          "chronological_rank": 2,
+          "catalogue_state": "2/5",
+          "nga_objectid": "10907",
+          "nga_accession": "1943.3.8410",
+          "medium": "etching",
+          "reference": "MacDonald, Margaret, Grischka Petri, Meg Hausberg, and Joanna Meacock. _James McNeill Whistler: The Etchings, A Catalogue Raisonn\u00e9._ Scotland: University of Glasgow, 2012, no. 20, ii/v.  http://etchings.arts.gla.ac.uk",
+          "saved_size": [
+            593,
+            1024
+          ]
+        },
+        {
+          "impression_id": "C_02",
+          "chronological_rank": 3,
+          "catalogue_state": "3/5",
+          "nga_objectid": "10909",
+          "nga_accession": "1943.3.8412",
+          "medium": "etching in black grey greenish fleck wove paper",
+          "reference": "MacDonald, Margaret, Grischka Petri, Meg Hausberg, and Joanna Meacock. _James McNeill Whistler: The Etchings, A Catalogue Raisonn\u00e9._ Scotland: University of Glasgow, 2012, no. 20, iii/v.  http://etchings.arts.gla.ac.uk.",
+          "saved_size": [
+            598,
+            1024
+          ]
+        },
+        {
+          "impression_id": "C_04",
+          "chronological_rank": 4,
+          "catalogue_state": "5/5",
+          "nga_objectid": "194540",
+          "nga_accession": "2015.19.362",
+          "medium": "etching in black on laid paper",
+          "reference": "MacDonald, Margaret, Grischka Petri, Meg Hausberg, and Joanna Meacock. _James McNeill Whistler: The Etchings, A Catalogue Raisonn\u00e9._ Scotland: University of Glasgow, 2012, no. 20, v/v.  http://etchings.arts.gla.ac.uk",
+          "saved_size": [
+            597,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_D",
+      "artist": "Rembrandt van Rijn",
+      "title": "Clement de Jonghe",
+      "true_order": [
+        "D_02",
+        "D_01",
+        "D_03",
+        "D_04"
+      ],
+      "impressions": [
+        {
+          "impression_id": "D_02",
+          "chronological_rank": 1,
+          "catalogue_state": "1/10",
+          "nga_objectid": "9916",
+          "nga_accession": "1943.3.7120",
+          "medium": "etching, drypoint and burin on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 264, state i/x.",
+          "saved_size": [
+            805,
+            1024
+          ]
+        },
+        {
+          "impression_id": "D_01",
+          "chronological_rank": 2,
+          "catalogue_state": "2/10",
+          "nga_objectid": "9917",
+          "nga_accession": "1943.3.7121",
+          "medium": "etching, drypoint and burin on laid paper [counterproof]",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 264, state ii/x.",
+          "saved_size": [
+            798,
+            1024
+          ]
+        },
+        {
+          "impression_id": "D_03",
+          "chronological_rank": 3,
+          "catalogue_state": "3/10",
+          "nga_objectid": "48579",
+          "nga_accession": "1964.8.1425",
+          "medium": "etching, drypoint and burin on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 264, state iii/x.",
+          "saved_size": [
+            807,
+            1024
+          ]
+        },
+        {
+          "impression_id": "D_04",
+          "chronological_rank": 4,
+          "catalogue_state": "4/10",
+          "nga_objectid": "9918",
+          "nga_accession": "1943.3.7122",
+          "medium": "etching, drypoint and burin on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 264, state iv/x.",
+          "saved_size": [
+            797,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_E",
+      "artist": "Rembrandt van Rijn",
+      "title": "Self-Portrait Etching at a Window",
+      "true_order": [
+        "E_03",
+        "E_02",
+        "E_01",
+        "E_04"
+      ],
+      "impressions": [
+        {
+          "impression_id": "E_03",
+          "chronological_rank": 1,
+          "catalogue_state": "3/9",
+          "nga_objectid": "33495",
+          "nga_accession": "1946.21.165",
+          "medium": "etching, drypoint, and engraving on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 240, state iii/ix.",
+          "saved_size": [
+            843,
+            1024
+          ]
+        },
+        {
+          "impression_id": "E_02",
+          "chronological_rank": 2,
+          "catalogue_state": "4/9",
+          "nga_objectid": "9931",
+          "nga_accession": "1943.3.7135",
+          "medium": "etching, drypoint, and engraving on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 240, state iv/ix.",
+          "saved_size": [
+            848,
+            1024
+          ]
+        },
+        {
+          "impression_id": "E_01",
+          "chronological_rank": 3,
+          "catalogue_state": "6/9",
+          "nga_objectid": "90727",
+          "nga_accession": "1994.63.1",
+          "medium": "etching, drypoint, and engraving on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 240, state vi/ix.",
+          "saved_size": [
+            831,
+            1024
+          ]
+        },
+        {
+          "impression_id": "E_04",
+          "chronological_rank": 4,
+          "catalogue_state": "8/9",
+          "nga_objectid": "9930",
+          "nga_accession": "1943.3.7134",
+          "medium": "etching, drypoint, and engraving on laid paper",
+          "reference": "_The New Hollstein Dutch & Flemish Etchings, Engravings and Woodcuts, 1450-1700_. (Rembrandt, Erik Hinterding and Jaco Rutgers, authors). Rotterdam: Sound & Vision Interactive, 1996-, no. 240, state viii/ix.",
+          "saved_size": [
+            831,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_F",
+      "artist": "Mary Cassatt",
+      "title": "Peasant Mother and Child",
+      "true_order": [
+        "F_05",
+        "F_03",
+        "F_04",
+        "F_02",
+        "F_01",
+        "F_06"
+      ],
+      "impressions": [
+        {
+          "impression_id": "F_05",
+          "chronological_rank": 1,
+          "catalogue_state": "2/10",
+          "nga_objectid": "33346",
+          "nga_accession": "1946.21.88",
+          "medium": "drypoint on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, ii/x.",
+          "saved_size": [
+            672,
+            840
+          ]
+        },
+        {
+          "impression_id": "F_03",
+          "chronological_rank": 2,
+          "catalogue_state": "5/10",
+          "nga_objectid": "5921",
+          "nga_accession": "1943.3.2746",
+          "medium": "color drypoint and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, v/x.",
+          "saved_size": [
+            673,
+            840
+          ]
+        },
+        {
+          "impression_id": "F_04",
+          "chronological_rank": 3,
+          "catalogue_state": "7/10",
+          "nga_objectid": "5923",
+          "nga_accession": "1943.3.2748",
+          "medium": "color drypoint and aquatint on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, vii/x.",
+          "saved_size": [
+            682,
+            840
+          ]
+        },
+        {
+          "impression_id": "F_02",
+          "chronological_rank": 4,
+          "catalogue_state": "8/10",
+          "nga_objectid": "5922",
+          "nga_accession": "1943.3.2747",
+          "medium": "color drypoint and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, viii/x.",
+          "saved_size": [
+            703,
+            840
+          ]
+        },
+        {
+          "impression_id": "F_01",
+          "chronological_rank": 5,
+          "catalogue_state": "9/10",
+          "nga_objectid": "5924",
+          "nga_accession": "1943.3.2749",
+          "medium": "color drypoint and aquatint on Japanese paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, ix/x.",
+          "saved_size": [
+            645,
+            840
+          ]
+        },
+        {
+          "impression_id": "F_06",
+          "chronological_rank": 6,
+          "catalogue_state": "10/10",
+          "nga_objectid": "5925",
+          "nga_accession": "1943.3.2750",
+          "medium": "color drypoint and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 17, x/x.",
+          "saved_size": [
+            677,
+            840
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_G",
+      "artist": "Mary Cassatt",
+      "title": "Afternoon Tea Party",
+      "true_order": [
+        "G_04",
+        "G_03",
+        "G_01",
+        "G_02"
+      ],
+      "impressions": [
+        {
+          "impression_id": "G_04",
+          "chronological_rank": 1,
+          "catalogue_state": "1/5",
+          "nga_objectid": "5917",
+          "nga_accession": "1943.3.2742",
+          "medium": "color drypoint, softground etching, and aquatint on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 13, i/v.",
+          "saved_size": [
+            812,
+            1024
+          ]
+        },
+        {
+          "impression_id": "G_03",
+          "chronological_rank": 2,
+          "catalogue_state": "2/5",
+          "nga_objectid": "33335",
+          "nga_accession": "1946.21.78",
+          "medium": "drypoint, softground etching, and aquatint on wove paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 13, ii/v.",
+          "saved_size": [
+            828,
+            1024
+          ]
+        },
+        {
+          "impression_id": "G_01",
+          "chronological_rank": 3,
+          "catalogue_state": "4/5",
+          "nga_objectid": "5918",
+          "nga_accession": "1943.3.2743",
+          "medium": "color drypoint, softground etching, and aquatint with touches of gold metallic paint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 13, iv/v.",
+          "saved_size": [
+            807,
+            1024
+          ]
+        },
+        {
+          "impression_id": "G_02",
+          "chronological_rank": 4,
+          "catalogue_state": "5/5",
+          "nga_objectid": "5919",
+          "nga_accession": "1943.3.2744",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 13, v/v.",
+          "saved_size": [
+            795,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "plate": "plate_H",
+      "artist": "Mary Cassatt",
+      "title": "The Fitting",
+      "true_order": [
+        "H_02",
+        "H_03",
+        "H_01",
+        "H_04"
+      ],
+      "impressions": [
+        {
+          "impression_id": "H_02",
+          "chronological_rank": 1,
+          "catalogue_state": "1/7",
+          "nga_objectid": "33336",
+          "nga_accession": "1946.21.79",
+          "medium": "drypoint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 9, i/vii.",
+          "saved_size": [
+            691,
+            1024
+          ]
+        },
+        {
+          "impression_id": "H_03",
+          "chronological_rank": 2,
+          "catalogue_state": "4/7",
+          "nga_objectid": "37078",
+          "nga_accession": "1950.1.42",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 9, iv/vii.",
+          "saved_size": [
+            725,
+            1024
+          ]
+        },
+        {
+          "impression_id": "H_01",
+          "chronological_rank": 3,
+          "catalogue_state": "6/7",
+          "nga_objectid": "71035",
+          "nga_accession": "1989.28.6",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 9, vi/vii.",
+          "saved_size": [
+            723,
+            1024
+          ]
+        },
+        {
+          "impression_id": "H_04",
+          "chronological_rank": 4,
+          "catalogue_state": "7/7",
+          "nga_objectid": "46727",
+          "nga_accession": "1963.10.252",
+          "medium": "color drypoint, softground etching, and aquatint on laid paper",
+          "reference": "Mathews, Nancy Mowll, and Barbara Stern Shapiro. _Mary Cassatt: The Color Prints_. New York: Harry N. Abrams, 1989, no. 9, vii/vii.",
+          "saved_size": [
+            734,
+            1024
+          ]
+        }
+      ]
+    }
+  ]
+}

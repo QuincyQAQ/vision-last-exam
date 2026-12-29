@@ -1,0 +1,19 @@
+Third-Party Open Access Dataset Attribution Notice
+
+All 36 printmaking impression images in this task are Open Access public-domain works
+dedicated under Creative Commons Zero (CC0 1.0 Universal) by the National Gallery of Art,
+Washington, D.C. (https://github.com/NationalGalleryOfArt/opendata).
+
+Included NGA Print Series & Catalogue Raisonné State Provenance:
+- Plate A (Mary Cassatt, In the Omnibus): states ii, iii, iv, vi, vii / vii (Mathews & Shapiro)
+- Plate B (Thomas Butts, Jr. after William Blake, Lear and Cordelia): states i-v / v (Bindman)
+- Plate C (James McNeill Whistler, La Marchande de Moutarde): states i, ii, iii, v / v (MacDonald et al.)
+- Plate D (Rembrandt van Rijn, Clement de Jonghe): states i-iv / x (New Hollstein no. 264)
+- Plate E (Rembrandt van Rijn, Self-Portrait Etching at a Window): states iii, iv, vi, viii / ix (New Hollstein)
+- Plate F (Mary Cassatt, Peasant Mother and Child): states ii, v, vii, viii, ix, x / x (Mathews & Shapiro)
+- Plate G (Mary Cassatt, Afternoon Tea Party): states i, ii, iv, v / v (Mathews & Shapiro)
+- Plate H (Mary Cassatt, The Fitting): states i, iv, vi, vii / vii (Mathews & Shapiro)
+
+Modifications: Cropped tightly to remove outer paper margins while preserving full copperplate
+work, standardized to <=1024 px, stripped of EXIF/XMP metadata, anonymized, and shuffled.
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/)
