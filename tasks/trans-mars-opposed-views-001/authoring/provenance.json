@@ -1,0 +1,271 @@
+{
+  "source": "NASA/JPL-Caltech Mars 2020 Perseverance Raw Images API (FRONT_HAZCAM_LEFT_A & REAR_HAZCAM_LEFT) + M20_waypoints.json",
+  "license": "Public-Domain-US-Government",
+  "shuffle_seed": 2026122912,
+  "pairs": [
+    {
+      "front_id": "front_01",
+      "rear_id": "rear_07",
+      "candidate_num": "P10",
+      "sol0": 1910,
+      "sol1": 1913,
+      "site_drive_0": [
+        89,
+        2450
+      ],
+      "site_drive_1": [
+        89,
+        2556
+      ],
+      "dist_m": 5.6,
+      "fwd_m": 5.59,
+      "right_m": 0.37,
+      "dyaw_deg": 18.7,
+      "dz_m": -0.48,
+      "front_imageid": "FLF_1910_0836508264_050ECM_N0892450FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1913_0836772498_731ECM_N0892556RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_02",
+      "rear_id": "rear_08",
+      "candidate_num": "P16",
+      "sol0": 1101,
+      "sol1": 1102,
+      "site_drive_0": [
+        51,
+        1348
+      ],
+      "site_drive_1": [
+        51,
+        1590
+      ],
+      "dist_m": 13.66,
+      "fwd_m": 10.14,
+      "right_m": 9.15,
+      "dyaw_deg": 2.6,
+      "dz_m": -0.4,
+      "front_imageid": "FLF_1101_0764687933_410ECM_N0511348FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1102_0764769784_800ECM_N0511590RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_03",
+      "rear_id": "rear_11",
+      "candidate_num": "P12",
+      "sol0": 91,
+      "sol1": 99,
+      "site_drive_0": [
+        4,
+        136
+      ],
+      "site_drive_1": [
+        4,
+        218
+      ],
+      "dist_m": 7.42,
+      "fwd_m": 5.62,
+      "right_m": -4.84,
+      "dyaw_deg": -19.5,
+      "dz_m": 0.03,
+      "front_imageid": "FLF_0091_0675031222_636ECM_N0040136FHAZ02003_07_295J",
+      "rear_imageid": "RLF_0099_0675737680_699ECM_N0040218RHAZ02002_01_295J"
+    },
+    {
+      "front_id": "front_04",
+      "rear_id": "rear_12",
+      "candidate_num": "P15",
+      "sol0": 999,
+      "sol1": 1000,
+      "site_drive_0": [
+        47,
+        4374
+      ],
+      "site_drive_1": [
+        47,
+        4404
+      ],
+      "dist_m": 13.99,
+      "fwd_m": 13.95,
+      "right_m": 1.15,
+      "dyaw_deg": 2.7,
+      "dz_m": -1.61,
+      "front_imageid": "FLF_0999_0755633592_816ECM_N0474374FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1000_0755716539_012ECM_N0474404RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_05",
+      "rear_id": "rear_01",
+      "candidate_num": "P11",
+      "sol0": 72,
+      "sol1": 73,
+      "site_drive_0": [
+        3,
+        2346
+      ],
+      "site_drive_1": [
+        3,
+        2430
+      ],
+      "dist_m": 9.83,
+      "fwd_m": 8.26,
+      "right_m": -5.33,
+      "dyaw_deg": -33.1,
+      "dz_m": 0.33,
+      "front_imageid": "FLF_0072_0673345269_347ECM_N0032346FHAZ02002_01_295J",
+      "rear_imageid": "RLF_0073_0673429238_896ECM_N0032430RHAZ02002_01_295J"
+    },
+    {
+      "front_id": "front_06",
+      "rear_id": "rear_05",
+      "candidate_num": "P01",
+      "sol0": 52,
+      "sol1": 65,
+      "site_drive_0": [
+        3,
+        2046
+      ],
+      "site_drive_1": [
+        3,
+        2150
+      ],
+      "dist_m": 7.02,
+      "fwd_m": 5.49,
+      "right_m": -4.38,
+      "dyaw_deg": -2.3,
+      "dz_m": 0.05,
+      "front_imageid": "FLF_0052_0671563995_536ECM_N0032046FHAZ02003_07_295J",
+      "rear_imageid": "RLF_0065_0672725701_793ECM_N0032150RHAZ02002_01_295J"
+    },
+    {
+      "front_id": "front_07",
+      "rear_id": "rear_02",
+      "candidate_num": "P17",
+      "sol0": 1156,
+      "sol1": 1157,
+      "site_drive_0": [
+        52,
+        2750
+      ],
+      "site_drive_1": [
+        52,
+        2824
+      ],
+      "dist_m": 13.53,
+      "fwd_m": 10.07,
+      "right_m": 9.03,
+      "dyaw_deg": -3.4,
+      "dz_m": -2.32,
+      "front_imageid": "FLF_1156_0769563138_347ECM_N0522750FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1157_0769651991_270ECM_N0522824RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_08",
+      "rear_id": "rear_03",
+      "candidate_num": "P19",
+      "sol0": 1790,
+      "sol1": 1792,
+      "site_drive_0": [
+        86,
+        700
+      ],
+      "site_drive_1": [
+        87,
+        0
+      ],
+      "dist_m": 3.08,
+      "fwd_m": 2.87,
+      "right_m": 1.12,
+      "dyaw_deg": 6.3,
+      "dz_m": 0.3,
+      "front_imageid": "FLF_1790_0825850194_850ECM_N0860700FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1792_0826024230_882ECM_N0870000RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_09",
+      "rear_id": "rear_04",
+      "candidate_num": "P09",
+      "sol0": 1668,
+      "sol1": 1669,
+      "site_drive_0": [
+        79,
+        2048
+      ],
+      "site_drive_1": [
+        80,
+        0
+      ],
+      "dist_m": 4.78,
+      "fwd_m": 4.32,
+      "right_m": 2.06,
+      "dyaw_deg": -18.0,
+      "dz_m": -1.15,
+      "front_imageid": "FLF_1668_0815017007_848ECM_N0792048FHAZ02418_01_295J",
+      "rear_imageid": "RLF_1669_0815113287_050ECM_N0800000RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_10",
+      "rear_id": "rear_09",
+      "candidate_num": "P05",
+      "sol0": 694,
+      "sol1": 695,
+      "site_drive_0": [
+        32,
+        2340
+      ],
+      "site_drive_1": [
+        33,
+        0
+      ],
+      "dist_m": 9.98,
+      "fwd_m": 9.94,
+      "right_m": 0.93,
+      "dyaw_deg": 0.3,
+      "dz_m": 0.95,
+      "front_imageid": "FLF_0694_0728556694_661ECM_N0322340FHAZ02418_01_295J",
+      "rear_imageid": "RLF_0695_0728648142_240ECM_N0330000RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_11",
+      "rear_id": "rear_06",
+      "candidate_num": "P03",
+      "sol0": 285,
+      "sol1": 286,
+      "site_drive_0": [
+        8,
+        734
+      ],
+      "site_drive_1": [
+        9,
+        0
+      ],
+      "dist_m": 7.77,
+      "fwd_m": 7.44,
+      "right_m": -2.24,
+      "dyaw_deg": 1.3,
+      "dz_m": 0.46,
+      "front_imageid": "FLF_0285_0692248059_522ECM_N0080734FHAZ02419_01_295J",
+      "rear_imageid": "RLF_0286_0692337230_118ECM_N0090000RHAZ02420_01_295J"
+    },
+    {
+      "front_id": "front_12",
+      "rear_id": "rear_10",
+      "candidate_num": "P02",
+      "sol0": 123,
+      "sol1": 124,
+      "site_drive_0": [
+        4,
+        1644
+      ],
+      "site_drive_1": [
+        4,
+        1712
+      ],
+      "dist_m": 8.19,
+      "fwd_m": 8.14,
+      "right_m": 0.86,
+      "dyaw_deg": 1.2,
+      "dz_m": 0.27,
+      "front_imageid": "FLF_0123_0677872196_026ECM_N0041644FHAZ02418_01_295J",
+      "rear_imageid": "RLF_0124_0677954826_065ECM_N0041712RHAZ02002_01_295J"
+    }
+  ]
+}
