@@ -5,8 +5,8 @@ import json
 import stat
 from pathlib import Path
 
-EXPECTED_FRONTS = {f"front_{i:02d}" for i in range(1, 13)}
-EXPECTED_REARS = {f"rear_{i:02d}" for i in range(1, 13)}
+EXPECTED_FRONTS = {f"front_{i:02d}" for i in range(1, 19)}
+EXPECTED_REARS = {f"rear_{i:02d}" for i in range(1, 19)}
 
 
 def _reject_constant(token: str):
@@ -34,10 +34,10 @@ def validate_payload(data):
         raise ValueError("Top-level object must contain only the 'matches' key")
     matches = data["matches"]
     if not isinstance(matches, dict) or set(matches.keys()) != EXPECTED_FRONTS:
-        raise ValueError("Keys of 'matches' must be exactly front_01 through front_12")
+        raise ValueError("Keys of 'matches' must be exactly front_01 through front_18")
     vals = list(matches.values())
     if any(type(v) is not str for v in vals) or set(vals) != EXPECTED_REARS:
-        raise ValueError("Values of 'matches' must be a 1-to-1 bijection onto rear_01 through rear_12")
+        raise ValueError("Values of 'matches' must be a 1-to-1 bijection onto rear_01 through rear_18")
     return matches
 
 
