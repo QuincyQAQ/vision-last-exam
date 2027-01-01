@@ -1,9 +1,9 @@
 Third-Party Dataset Attribution Notice
 
 This task uses silent video excerpts derived from the open-source dataset:
-  unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher
+  unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0
   Revision: 8d9600ffcecdb5216ecaec00569f9c42646d581b
-  URL: https://huggingface.co/datasets/unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher
+  URL: https://huggingface.co/datasets/unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0
   Author / Publisher: Unitree Robotics
   License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
 

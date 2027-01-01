@@ -1,5 +1,5 @@
 {
-  "dataset_repo": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher",
+  "dataset_repo": "unitreerobotics/G1_WBT_SMPL_Inspire_Walk_To_Table_Put_Cups_And_Rack_Plates_In_Dishwasher_v0",
   "dataset_revision": "8d9600ffcecdb5216ecaec00569f9c42646d581b",
   "license": "Apache-2.0",
   "selection_rule": "16 single-lift episodes ([36, 37, 38, 41, 42, 43, 47, 48, 49, 50, 51, 62, 65, 69, 70, 71]) with identical wrist-camera mount, grasp-aligned [t_grasp - 0.5s, t_grasp + 3.5s] (4.0s) transfer window, and strict dual-camera full-clip zero-face visual audit.",
